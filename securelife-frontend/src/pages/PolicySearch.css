@@ -1,0 +1,9 @@
+.ps-bar { display: flex; gap: 12px; align-items: flex-start; flex-wrap: wrap; margin-bottom: 20px; }
+.ps-bar .search-box { margin-bottom: 0; max-width: 320px; }
+.ps-or { align-self: center; color: #64748b; }
+.ps-select { padding: 12px 14px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 15px; min-width: 260px; }
+
+.badge { padding: 4px 10px; border-radius: 12px; font-size: 12px; font-weight: 600; background: #e2e8f0; color: #475569; }
+.badge-ACTIVE { background: #dcfce7; color: #166534; }
+.badge-PENDING_PAYMENT, .badge-PENDING_REVIEW, .badge-PARTIAL { background: #ffedd5; color: #9a3412; }
+.badge-SUCCESS { background: #dcfce7; color: #166534; }
