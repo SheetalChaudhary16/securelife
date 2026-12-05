@@ -86,7 +86,7 @@ The backend is layered: controllers expose REST endpoints, services hold the bus
 **Prerequisites:** JDK, Node.js, MySQL 8
 
 1. Create the database by running the schema script in MySQL Workbench (it creates the `securelife` database, tables and seed data).
-2. In `securelife-backend/src/main/resources/application.properties`, set your MySQL username and password.
+2. In `securelife-backend/src/main/resources/`, create a file named `application-local.properties` containing one line with your MySQL password: `spring.datasource.password=YOUR_PASSWORD` (this file is git-ignored). Also check the username in `application.properties`.
 3. Start the backend:
    ```
    cd securelife-backend
